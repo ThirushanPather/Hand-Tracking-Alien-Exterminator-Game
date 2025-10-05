@@ -2,6 +2,10 @@
 
 A Python game that uses real-time hand tracking with MediaPipe to exterminate aliens on screen. Track your hand movements through your webcam to swat flying aliens!
 
+## Demo
+
+![Gameplay Demo](gameplay.gif)
+
 ## Features
 - Real-time hand tracking using MediaPipe and OpenCV
 - Your aim is to extinguish the aliens but not the innocent birds!
